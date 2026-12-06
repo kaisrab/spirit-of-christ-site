@@ -69,18 +69,18 @@
             </div>
 
             <!-- Mobile Toggle -->
-            <button class="lg:hidden p-2" onclick="toggleMenu()">
+            <button class="lg:hidden p-2" onclick="toggleMenu()" aria-label="Toggle Navigation Menu">
                 <i data-lucide="menu" id="menu-icon"></i>
             </button>
         </div>
         
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-royal border-t border-white/10 px-4 py-6 space-y-4">
-            <a href="#mission" class="block text-lg font-medium" onclick="toggleMenu()">Our Mission</a>
-            <a href="#pastor" class="block text-lg font-medium" onclick="toggleMenu()">The Pastor</a>
-            <a href="#history" class="block text-lg font-medium" onclick="toggleMenu()">Our History</a>
-            <a href="#auxiliaries" class="block text-lg font-medium" onclick="toggleMenu()">Ministries</a>
-            <a href="#giving" class="block text-lg font-bold text-gold" onclick="toggleMenu()">Give Now</a>
+       <div id="mobile-menu" class="hidden lg:hidden bg-royal border-t border-white/10 px-4 py-8 space-y-6">
+            <a href="#pastor" class="block text-xl font-medium" onclick="toggleMenu()">Our Pastor</a>
+            <a href="#history" class="block text-xl font-medium" onclick="toggleMenu()">Our History</a>
+            <a href="#mission" class="block text-xl font-medium" onclick="toggleMenu()">Our Mission</a>
+            <a href="#auxiliaries" class="block text-xl font-medium" onclick="toggleMenu()">Our Outreach</a>
+            <a href="#giving" class="block text-xl font-bold text-gold" onclick="toggleMenu()">Give Now</a>
         </div>
     </nav>
 
