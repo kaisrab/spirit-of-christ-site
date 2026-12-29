@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work with Us & Outreach | Spirit of Christ Baptist Church</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: '#1a365d',
+                        sky: '#e0f2fe',
+                        gold: '#fbbf24',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="glass-nav text-white py-2 shadow-2xl sticky top-0 z-50 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4 py-1">
+                <div class="bg-white p-0.5 rounded-full shadow-lg logo-glow">
+                    <img src="logo_c.png" alt="Spirit of Christ Logo" class="h-14 w-14 md:h-16 md:w-16 rounded-full object-cover" onerror="this.src='logo.png'">
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-lg md:text-xl font-bold tracking-tight leading-none uppercase">Spirit of Christ</span>
+                    <span class="text-[10px] md:text-xs font-medium tracking-[0.2em] text-gold uppercase">Baptist Church</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex space-x-8 items-center text-sm font-semibold uppercase tracking-wider">
+                <a href="pastor.html" class="hover:text-gold transition">Our Pastor</a>
+                <a href="history.html" class="hover:text-gold transition">Our History</a>
+                <a href="index.html#mission" class="hover:text-gold transition">Our Mission</a>
+                <a href="outreach.html" class="text-gold transition">Our Outreach</a>
+                <a href="giving.html" class="bg-gold text-royal px-6 py-2.5 rounded-full font-bold hover:bg-white transition shadow-lg transform hover:scale-105 active:scale-95">Give Now</a>
+            </div>
+
+            <button class="lg:hidden p-2" onclick="toggleMenu()" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-royal border-t border-white/10 px-4 py-8 space-y-6">
+            <a href="pastor.html" class="block text-xl font-medium" onclick="toggleMenu()">Our Pastor</a>
+            <a href="history.html" class="block text-xl font-medium" onclick="toggleMenu()">Our History</a>
+            <a href="index.html#mission" class="block text-xl font-medium" onclick="toggleMenu()">Our Mission</a>
+            <a href="outreach.html" class="block text-xl font-medium text-gold" onclick="toggleMenu()">Our Outreach</a>
+            <a href="giving.html" class="block text-xl font-bold text-gold" onclick="toggleMenu()">Give Now</a>
+        </div>
+    </nav>
+
+    <!-- Work with Us Section (5 Boxes) -->
+    <section id="auxiliaries" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16 space-y-4">
+                <h1 class="text-4xl md:text-5xl font-bold text-royal">Work with Us</h1>
+                <div class="w-24 h-1.5 bg-gold mx-auto rounded-full"></div>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
+                    At Spirit of Christ, there is a place for everyone to serve and belong. We provide essential services and emotional support to our membership and the Forestville community at large. Whether by feeding those in need, providing support to young mothers, or furnishing the homes of returning citizens and people experiencing homelessness – we aim to bring God’s spirit to those who are truly in need.
+                </p>
+                <p class="text-lg font-semibold text-royal">Connect with one of our ministries today!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1. Mission & Outreach (Food, Fashion, Pamper & Furniture) -->
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container">
+                            <div class="carousel-track" id="aux-outreach" data-current="0">
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/10RWeSx1sG4KHQstCp49yFe19Ku8JbZPv" alt="Food Ministry" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/10tgV9cBnoGJhlV5ShP_1187AOJkQ9Xvf" alt="Food Ministry 2" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/146btGVInjtEI9VaWP8bpyU0M2BB3tHZK" alt="Food Ministry 3" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1gddN5M742PMTO2UKvybBtNR3Hwftq3q3" alt="Food Ministry 4" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1M8y6MYxsG6YdR4G1lof4UmMrJt28_qzE" alt="Food Ministry 5" class="w-full h-full object-cover object-center"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/159xCPDpDM3OJOgS59DCMuWNWMlbPPbHY" alt="Outreach 6" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1N-lwB7cg0EWAKt0z_RMeVvnoJGOxddxE" alt="Outreach 7" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1SoJFg4VjLGuzVnGuQHjxzvzHmaX3fxPw" alt="Outreach 8" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1dpp3eXNWAlWHMvrU5BPgyahpTNZmqWTv" alt="Outreach 9" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1snYSG0p7A9XcadLAHPU0Tz8MD0Col-CZ" alt="Outreach 10" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1hgNbxNt6AFVOd73T1yWWtt2YO-wM6-ki" alt="Outreach 11" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/14JH-xgWuuzxaQjD8FP6wY_h01hISj0ud" alt="Outreach 12" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/128PIGyMmNQLcs3Cx04xu8QT4qPkeAQ-m" alt="Outreach 13" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1Hk57SkvKfCWG396Gp6vH5WUXULxBkF-v" alt="Outreach 14" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1miHtnDAgWzgVHmoIx2ivzZUpSDcwlLE8" alt="Outreach 15" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1hMeouEvgeCJrfUqiO0HCb-4krrWKOTKV" alt="Outreach 16" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1gUaLzkjnH0qJqvi-3wnGxST8nzFolutG" alt="Outreach 17" class="w-full h-full object-cover object-top"></div>
+                            </div>
+                        </div>
+                        <button onclick="moveCarousel('aux-outreach', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                        <button onclick="moveCarousel('aux-outreach', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Mission & Outreach</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Providing support and community services for our neighbors in need through our Food, Fashion, Pamper and Furniture Ministry.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Youth & Young Adults -->
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container">
+                            <div class="carousel-track" id="aux-youth" data-current="0">
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1q3H6Itq8ihwMtQhll-mY6CDMVm4T8H_0" alt="Youth Activity 1" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1icLH_Fr_1zdIu_aa4T9-V1vIw2icnW-f" alt="Youth Activity 2" class="w-full h-full object-cover object-top"></div>
+                                <div class="carousel-slide"><img src="https://lh3.googleusercontent.com/d/1OPfsBs9HVpTvYRK9SfsMGNYApx1jp0Al" alt="Youth Activity 3" class="w-full h-full object-cover object-top"></div>
+                            </div>
+                        </div>
+                        <button onclick="moveCarousel('aux-youth', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                        <button onclick="moveCarousel('aux-youth', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Youth & Young Adults</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Empowering the next generation with solid biblical foundations and dynamic leadership skills through our Christian Education ministry, scholarship program and youth activities.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Life Management -->
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container">
+                            <div class="carousel-track" id="aux-life" data-current="0">
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800" alt="Life Management Counseling" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800" alt="Support Workshops" class="w-full h-full object-cover"></div>
+                            </div>
+                        </div>
+                        <button onclick="moveCarousel('aux-life', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                        <button onclick="moveCarousel('aux-life', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Life Management</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Walking together toward wholeness with compassionate counseling, mental health services, re-entry and recovery support.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Christian Education -->
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container">
+                            <div class="carousel-track" id="aux-education" data-current="0">
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800" alt="Christian Education" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800" alt="Bible Study Class" class="w-full h-full object-cover"></div>
+                            </div>
+                        </div>
+                        <button onclick="moveCarousel('aux-education', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                        <button onclick="moveCarousel('aux-education', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Christian Education</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Equipping saints for work in ministry by teaching biblical truth and preparing them to lead with purpose and grace.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Foreign Missions -->
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container">
+                            <div class="carousel-track" id="aux-foreign" data-current="0">
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800" alt="Foreign Missions" class="w-full h-full object-cover"></div>
+                                <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800" alt="Global Outreach" class="w-full h-full object-cover"></div>
+                            </div>
+                        </div>
+                        <button onclick="moveCarousel('aux-foreign', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                        <button onclick="moveCarousel('aux-foreign', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/30 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Foreign Missions</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Extending the reach of the Gospel globally by empowering local communities and sharing Christ’s love with sister churches in Sierra Leone and Jamaica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect With Us Section (Instagram Grid Preview) -->
+    <section id="connect" class="py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16 space-y-4">
+                <div class="inline-flex p-3 rounded-2xl bg-royal/10 text-royal mb-2">
+                    <i data-lucide="share-2" class="w-8 h-8"></i>
+                </div>
+                <h2 class="text-5xl font-bold text-royal">Connect With Us</h2>
+                <div class="w-24 h-1.5 bg-gold mx-auto rounded-full"></div>
+                <p class="text-xl text-slate-600 font-light">Connect with us online! Follow <a href="https://www.instagram.com/socbc_church/" target="_blank" class="text-royal font-semibold underline">@socbc_church</a></p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="https://www.instagram.com/socbc_church/" target="_blank" class="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
+                    <img src="IMG_8656.jpeg" alt="Instagram Preview 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-royal/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-8 h-8"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/socbc_church/" target="_blank" class="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
+                    <img src="IMG_8659.jpeg" alt="Instagram Preview 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-royal/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-8 h-8"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/socbc_church/" target="_blank" class="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
+                    <img src="IMG_9009.jpeg" alt="Instagram Preview 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" onerror="this.src='IMG_9009.PNG'">
+                    <div class="absolute inset-0 bg-royal/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-8 h-8"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/socbc_church/" target="_blank" class="aspect-square rounded-2xl overflow-hidden shadow-md group relative">
+                    <img src="IMG_7094.PNG" alt="Instagram Preview 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-royal/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-8 h-8"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-royal text-white py-20 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-white/10 pb-16">
+            <div class="space-y-6">
+                <div class="flex items-center gap-4">
+                    <img src="logo_c.png" alt="Logo" class="h-14 w-14 rounded-full border border-white/30">
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold leading-none">Spirit of Christ</span>
+                        <span class="text-xs font-bold text-gold tracking-widest uppercase">Baptist Church</span>
+                    </div>
+                </div>
+                <p class="text-blue-200 text-sm leading-relaxed">A community of believers dedicated to discipling and serving our neighbors through the love of Christ since 1992.</p>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Reach Out</h4>
+                <ul class="space-y-4 text-blue-100 text-sm">
+                    <li class="flex gap-3 items-center"><i data-lucide="phone" class="w-5 h-5 text-gold shrink-0"></i> (301) 967-1911</li>
+                    <li class="flex gap-3 items-center"><i data-lucide="mail" class="w-5 h-5 text-gold shrink-0"></i> info@spiritofchristbc.org</li>
+                </ul>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Location & Service</h4>
+                <ul class="space-y-4 text-blue-100 text-sm">
+                    <li class="flex gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0"></i> 8005 Cryden Way, Forestville, MD 20747</li>
+                    <li class="flex gap-3"><i data-lucide="clock" class="w-5 h-5 text-gold shrink-0"></i> Sundays at 10:30 AM</li>
+                </ul>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Get Connected</h4>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/socbc.church/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.instagram.com/socbc_church/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCMC-3YvVgNGIKHzU6hZlw" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="youtube" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <p class="text-blue-200/70 text-xs italic">Spirit of Christ Baptist Church is a 501(c)(3) non-profit organization. All gifts are tax-deductible.</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-8 flex flex-col md:flex-row justify-between items-center text-xs text-blue-400">
+            <p>&copy; 2026 Spirit of Christ Baptist Church. All Rights Reserved.</p>
+            <p class="mt-4 md:mt-0 italic font-medium text-gold/60">"Discipling believers to serve Christ by serving others."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
