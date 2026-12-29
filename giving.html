@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ways to Support | Spirit of Christ Baptist Church</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: '#1a365d',
+                        sky: '#e0f2fe',
+                        gold: '#fbbf24',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="glass-nav text-white py-2 shadow-2xl sticky top-0 z-50 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-4 py-1">
+                <div class="bg-white p-0.5 rounded-full shadow-lg logo-glow">
+                    <img src="logo_c.png" alt="Spirit of Christ Logo" class="h-14 w-14 md:h-16 md:w-16 rounded-full object-cover" onerror="this.src='logo.png'">
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-lg md:text-xl font-bold tracking-tight leading-none uppercase">Spirit of Christ</span>
+                    <span class="text-[10px] md:text-xs font-medium tracking-[0.2em] text-gold uppercase">Baptist Church</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex space-x-8 items-center text-sm font-semibold uppercase tracking-wider">
+                <a href="pastor.html" class="hover:text-gold transition">Our Pastor</a>
+                <a href="history.html" class="hover:text-gold transition">Our History</a>
+                <a href="index.html#mission" class="hover:text-gold transition">Our Mission</a>
+                <a href="outreach.html" class="hover:text-gold transition">Our Outreach</a>
+                <a href="giving.html" class="bg-gold text-royal px-6 py-2.5 rounded-full font-bold hover:bg-white transition shadow-lg transform hover:scale-105 active:scale-95">Give Now</a>
+            </div>
+
+            <button class="lg:hidden p-2" onclick="toggleMenu()" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-royal border-t border-white/10 px-4 py-8 space-y-6">
+            <a href="pastor.html" class="block text-xl font-medium" onclick="toggleMenu()">Our Pastor</a>
+            <a href="history.html" class="block text-xl font-medium" onclick="toggleMenu()">Our History</a>
+            <a href="index.html#mission" class="block text-xl font-medium" onclick="toggleMenu()">Our Mission</a>
+            <a href="outreach.html" class="block text-xl font-medium" onclick="toggleMenu()">Our Outreach</a>
+            <a href="giving.html" class="block text-xl font-bold text-gold" onclick="toggleMenu()">Give Now</a>
+        </div>
+    </nav>
+
+    <!-- Ways to Support Section -->
+    <section id="giving" class="py-24 bg-white min-h-[70vh] flex items-center">
+        <div class="max-w-5xl mx-auto px-4 w-full">
+            <div class="text-center mb-16">
+                <div class="inline-flex p-4 rounded-full bg-gold/10 text-gold mb-6">
+                    <i data-lucide="heart" class="w-10 h-10"></i>
+                </div>
+                <h1 class="text-5xl font-bold text-royal mb-6">Ways to Support</h1>
+                <p class="text-xl text-slate-600 max-w-2xl mx-auto font-light">Your generosity allows Spirit of Christ to fulfill its mission and vision in the community.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Givelify -->
+                <a href="https://www.givelify.com/donate/MzkzNzQ=/selection" target="_blank" rel="noopener noreferrer" class="p-8 border-2 border-slate-100 rounded-3xl hover:border-gold hover:shadow-2xl transition-all group bg-white text-center">
+                    <div class="w-12 h-12 bg-royal text-white rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-royal mb-2">Givelify</h3>
+                    <p class="text-sm text-slate-500">Fast, Secure, Online Giving</p>
+                </a>
+
+                <!-- Zelle / CashApp Info -->
+                <div class="p-8 border-2 border-slate-100 rounded-3xl bg-sky/30 text-center flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-royal mb-4">Electronic Transfers</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-3 bg-white rounded-xl shadow-sm">
+                            <span class="text-xs font-bold uppercase text-slate-400">CashApp</span>
+                            <span class="font-bold text-royal">$give2socbc</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-white rounded-xl shadow-sm">
+                            <span class="text-xs font-bold uppercase text-slate-400">Zelle</span>
+                            <span class="font-bold text-royal">socbc@verizon.net</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mail -->
+                <div class="p-8 border-2 border-slate-100 rounded-3xl bg-white text-center">
+                    <div class="w-12 h-12 bg-slate-100 text-slate-400 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="mail"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-royal mb-2">Mail a Check</h3>
+                    <p class="text-sm text-slate-500">8005 Cryden Way<br>Forestville, MD 20747</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-royal text-white py-20 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-white/10 pb-16">
+            <div class="space-y-6">
+                <div class="flex items-center gap-4">
+                    <img src="logo_c.png" alt="Logo" class="h-14 w-14 rounded-full border border-white/30">
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold leading-none">Spirit of Christ</span>
+                        <span class="text-xs font-bold text-gold tracking-widest uppercase">Baptist Church</span>
+                    </div>
+                </div>
+                <p class="text-blue-200 text-sm leading-relaxed">A community of believers dedicated to discipling and serving our neighbors through the love of Christ since 1992.</p>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Reach Out</h4>
+                <ul class="space-y-4 text-blue-100 text-sm">
+                    <li class="flex gap-3 items-center"><i data-lucide="phone" class="w-5 h-5 text-gold shrink-0"></i> (301) 967-1911</li>
+                    <li class="flex gap-3 items-center"><i data-lucide="mail" class="w-5 h-5 text-gold shrink-0"></i> info@spiritofchristbc.org</li>
+                </ul>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Location & Service</h4>
+                <ul class="space-y-4 text-blue-100 text-sm">
+                    <li class="flex gap-3"><i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0"></i> 8005 Cryden Way, Forestville, MD 20747</li>
+                    <li class="flex gap-3"><i data-lucide="clock" class="w-5 h-5 text-gold shrink-0"></i> Sundays at 10:30 AM</li>
+                </ul>
+            </div>
+
+            <div class="space-y-6">
+                <h4 class="text-gold font-bold uppercase tracking-widest text-xs">Get Connected</h4>
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/socbc.church/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.instagram.com/socbc_church/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCMC-3YvVgNGIKHzU6hZlw" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="relative p-3 bg-white/10 rounded-full hover:bg-gold hover:text-royal transition flex items-center justify-center w-12 h-12">
+                        <i data-lucide="youtube" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <p class="text-blue-200/70 text-xs italic">Spirit of Christ Baptist Church is a 501(c)(3) non-profit organization. All gifts are tax-deductible.</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-8 flex flex-col md:flex-row justify-between items-center text-xs text-blue-400">
+            <p>&copy; 2026 Spirit of Christ Baptist Church. All Rights Reserved.</p>
+            <p class="mt-4 md:mt-0 italic font-medium text-gold/60">"Discipling believers to serve Christ by serving others."</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
