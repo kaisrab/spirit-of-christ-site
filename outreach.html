@@ -106,7 +106,34 @@
                 </div>
 
                 <!-- 2. Youth & Young Adults -->
-                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+               <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
+                    <div class="h-60 relative overflow-hidden">
+                        <div class="carousel-container w-full h-full overflow-hidden">
+                            <div class="carousel-track flex w-full h-full transition-transform duration-500 ease-out" id="aux-youth" data-current="0">
+                                <div class="carousel-slide w-full h-full shrink-0">
+                                    <img src="https://lh3.googleusercontent.com/d/1q3H6Itq8ihwMtQhll-mY6CDMVm4T8H_0" alt="Youth Activity 1" class="w-full h-full object-cover object-center">
+                                </div>
+                                <div class="carousel-slide w-full h-full shrink-0">
+                                    <img src="https://lh3.googleusercontent.com/d/1icLH_Fr_1zdIu_aa4T9-V1vIw2icnW-f" alt="Youth Activity 2" class="w-full h-full object-cover object-[50%_20%]">
+                                </div>
+                                <div class="carousel-slide w-full h-full shrink-0">
+                                    <img src="https://lh3.googleusercontent.com/d/1OPfsBs9HVpTvYRK9SfsMGNYApx1jp0Al" alt="Youth Activity 3" class="w-full h-full object-cover object-[50%_15%]">
+                                </div>
+                            </div>
+                        </div>
+                        <button type="button" onclick="moveCarousel('aux-youth', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/40 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition">
+                            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                        </button>
+                        <button type="button" onclick="moveCarousel('aux-youth', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/40 p-2 rounded-full text-white opacity-0 group-hover:opacity-100 transition">
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <div class="p-8 flex-grow">
+                        <h3 class="text-2xl font-bold text-royal mb-3">Youth & Young Adults</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Empowering the next generation with solid biblical foundations and dynamic leadership skills through our Christian Education ministry, scholarship program and youth activities.</p>
+                    </div>
+                </div>
+                <!-- <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
                     <div class="h-60 relative overflow-hidden">
                         <div class="carousel-container">
                             <div class="carousel-track" id="aux-youth" data-current="0">
@@ -122,7 +149,7 @@
                         <h3 class="text-2xl font-bold text-royal mb-3">Youth & Young Adults</h3>
                         <p class="text-slate-600 text-sm leading-relaxed">Empowering the next generation with solid biblical foundations and dynamic leadership skills through our Christian Education ministry, scholarship program and youth activities.</p>
                     </div>
-                </div>
+                </div>-->
 
                 <!-- 3. Life Management -->
                 <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 group flex flex-col">
